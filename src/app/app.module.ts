@@ -11,20 +11,24 @@ import { Route, RouterModule, Routes } from '@angular/router';
 
 const routes:Routes = [
   {
-    path:'home',
+    path:'',
     component: HomeComponent ,
   },
   {
     path:'about',
     component: AboutusComponent ,
   },
-    {
-    path:'orders details',
-    component: OrderDetailsComponent,
+  {
+    path:'orders',
+    component: OrdersComponent,
   },
   {
-    path:'home/orders',
-    component: OrdersComponent,
+    path:'orders-details',
+    component: OrderDetailsComponent,
+  },
+   {
+    path:'orders-details/:orderID',
+    component: OrderDetailsComponent,
   },
   {
     path:'logout',
