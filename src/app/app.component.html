@@ -1,33 +1,39 @@
 <div class="d-flex justify-content-end">
-<nav class="navbar navbar-light"> 
-<div class="container-fluid"> 
-<ul class="navbar-nav d-flex flex-row">
-<li class="nav-item p-2">
-   <a class="nav-link btn btn-primary me-3 p-2" routerLink="">Home</a>
-</li>
-<li class="nav-item p-2">
-   <a class="nav-link btn btn-primary me-3 p-2" routerLink="about">About Us</a>
-</li>
-<li class="nav-item p-2">
-  <a class="nav-link btn btn-primary me-3 p-2" routerLink = "orders">customer Orders</a>
-</li>
-<li class="nav-item p-2">
-   <a class="nav-link btn btn-primary me-3 p-2" routerLink="orders-details">Order Details</a>
-</li>
-<li class="nav-item p-2">
-   <a class="nav-link btn btn-primary me-3 p-2">Instructions</a>
-</li>
-<li class="nav-item p-2">
-   <a class="nav-link btn btn-primary me-3 p-2" routerLink = "logout">Logout</a>
-</li>
-</ul>
+   <nav class="navbar navbar-light">
+      <div class="container-fluid">
+         <ul class="navbar-nav d-flex flex-row">
+            <li class="nav-item p-2">
+               <a class="nav-link btn btn-primary me-3 p-2" routerLink="">Home</a>
+            </li>
+            <li class="nav-item p-2">
+               <a class="nav-link btn btn-primary me-3 p-2" routerLink="about">About Us</a>
+            </li>
+            <li class="nav-item p-2">
+               <a class="nav-link btn btn-primary me-3 p-2" routerLink="orders">customer Orders</a>
+            </li>
+            <li class="nav-item p-2">
+               <a class="nav-link btn btn-primary me-3 p-2" routerLink="orders-details">Order Details</a>
+            </li>
+            <li class="nav-item p-2">
+               <a class="nav-link btn btn-primary me-3 p-2">Instructions</a>
+            </li>
+            <li class="nav-item p-2">
+               <a class="nav-link btn btn-primary me-3 p-2" routerLink="logout">Logout</a>
+            </li>
+         </ul>
+      </div>
+   </nav>
 </div>
-</nav>
+
+
+
+<div class="container">
+   <div class="row">
+      <div class="col-12">
+         <router-outlet></router-outlet>
+      </div>
+   </div>
 </div>
 
 
-
-
-
-<router-outlet></router-outlet>
 <!-- <button class="btn btn-primary">Primary</button> -->

@@ -1,5 +1,5 @@
-<!-- <p>order-details works!</p> -->
-<div class="row">
+<p>order-details works!</p>
+<div class="row" *ngIf="ordersData.length == 0">
     <div class="col-md-8">
         <h1>Order details</h1>
         <p>
@@ -11,3 +11,19 @@
         </p>
     </div>
 </div>
+
+<ul style = "list-style: none">
+    <li *ngFor = "let item of ordersData">
+        <p><strong>Id:</strong>{{item.Id}}</p>
+        <p><strong>ContactNo : </strong>{{ item.ContactNo }}</p>
+        <p><strong>DeleveryDate :</strong>{{item.DeleveryDate}}</p>
+        <p><strong>FeebackFromCustomers :</strong>{{item.DeleveryDate}}</p>
+        <p><strong>Location:</strong>{{ item.Location }}</p>
+        <p><strong>OrderName:</strong>{{item.OrderName }}</p>
+        <p><strong>OrderPrice:</strong>{{item.OrderPrice}}</p>
+        <p><strong>Service:</strong>{{item.Service}}</p>
+    </li>
+</ul>
+
+
+

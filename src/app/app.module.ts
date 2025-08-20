@@ -4,7 +4,7 @@ import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent } from './app.component';
 import { HomeComponent } from './home/home.component';
 import { AboutusComponent } from './aboutus/aboutus.component';
-import { OrderDetailsComponent } from './order-details/order-details.component';
+import { OrderdetailsComponent } from './order-details/order-details.component';
 import { OrdersComponent } from './orders/orders.component';
 import { LogoutComponent } from './logout/logout.component';
 import { Route, RouterModule, Routes } from '@angular/router';
@@ -24,11 +24,11 @@ const routes:Routes = [
   },
   {
     path:'orders-details',
-    component: OrderDetailsComponent,
+    component: OrderdetailsComponent,
   },
    {
     path:'orders-details/:orderID',
-    component: OrderDetailsComponent,
+    component: OrderdetailsComponent,
   },
   {
     path:'logout',
@@ -40,7 +40,7 @@ const routes:Routes = [
     AppComponent,
     HomeComponent,
     AboutusComponent,
-    OrderDetailsComponent,
+    OrderdetailsComponent,
     OrdersComponent,
     LogoutComponent
   ],
