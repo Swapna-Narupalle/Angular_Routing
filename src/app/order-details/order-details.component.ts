@@ -23,7 +23,28 @@ export class OrderdetailsComponent implements OnInit{
       let parameterID = +parameterData.orderID;
       this.ordersData = orders.filter((record)=>{return record.Id==parameterID});
     })
+
+
+    // this.activateRoute.queryParams.subscribe((parameterData:any)=>{
+    //   console.log(parameterData); // {Id:1}
+
+    //   let orders = this.orderDetailsService.getOrders();  // 2 records
+    //   let parameterID = +parameterData.orderId;
+    //   this.ordersData = orders.filter((record)=>{return record.Id==parameterID});
+    // })
+
+
+    // this.activateRoute.fragment.subscribe((parameterData:any)=>{
+    //   console.log(parameterData); // {Id:1}
+
+    //   let orders = this.orderDetailsService.getOrders();  // 2 records
+    //   let parameterID = +parameterData; //"1" --> 1
+    //   this.ordersData = orders.filter((record)=>{return record.Id==parameterID});
+    // })
   }
+
+
+  
 
 }
 

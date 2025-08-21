@@ -16,7 +16,32 @@
             </thead>
             <tbody>
                   <tr *ngFor="let item of OrdersList">
-                      <td><a [routerLink]="['../orders-details',item.Id]">{{item.Id}}</a></td>
+                      
+                      <!-- <td><a [routerLink]="['../orders-details',item.Id]">{{item.Id}}</a></td> -->
+                      <!-- Passing as parameter
+                      <td><a class="link-primary" 
+                        style="cursor: pointer;" 
+                        (click)="navOrdersDetailsPage(item.Id)">{{item.Id}}</a></td> -->
+                      
+                      
+                      <!-- passing as  querystring -->
+                      <!-- <td><a [routerLink]="['../orders-details']"
+                         [queryParams]="{'orderId':item.Id}">{{item.Id}}</a></td> -->
+
+
+                    <!-- passing as Fragment -->
+                    <!-- [fragment]="item.Id"> -->
+                    <!-- <td><a [routerLink]="['../orders-details']"
+                    fragment="{{item.Id}}">
+                        {{item.Id}}</a></td> -->
+
+
+                     
+                      <td><a class="link-primary" style="cursor: pointer;" (click)="navOrdersDetailsPage(item.Id)">{{item.Id}}</a></td> 
+
+
+
+        
                       <td>{{item.Ordername}}</td>
                       <td>{{item.Orderprice}}</td>
                   </tr>

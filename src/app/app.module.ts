@@ -8,6 +8,7 @@ import { OrderdetailsComponent } from './order-details/order-details.component';
 import { OrdersComponent } from './orders/orders.component';
 import { LogoutComponent } from './logout/logout.component';
 import { Route, RouterModule, Routes } from '@angular/router';
+import {canActivateGuardGuard} from './can-activate-guard.guard';
 
 const routes:Routes = [
   {
@@ -29,6 +30,7 @@ const routes:Routes = [
    {
     path:'orders-details/:orderID',
     component: OrderdetailsComponent,
+    canActivate: [canActivateGuardGuard]
   },
   {
     path:'logout',

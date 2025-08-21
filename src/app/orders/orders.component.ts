@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import {OrdersService} from '../orders.service';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-orders',
@@ -9,7 +10,14 @@ import {OrdersService} from '../orders.service';
 export class OrdersComponent {
       
       OrdersList:any;
-      constructor(private ordersService:OrdersService){ 
+      constructor(private ordersService:OrdersService, private router: Router){ 
         this.OrdersList = this.ordersService.getOrders();
+      }
+
+      navOrdersDetailsPage(id:any){
+          this.router.navigate(["../orders-details", id]); //Parameter
+        //  this.router.navigate(["../orders-details"], {queryParams:{'orderId':id}}); //query Parameter
+        //  this.router.navigate(["../orders-details"], {fragment:id}); //fragment
+
       }
 }
