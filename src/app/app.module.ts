@@ -9,6 +9,9 @@ import { OrdersComponent } from './orders/orders.component';
 import { LogoutComponent } from './logout/logout.component';
 import { Route, RouterModule, Routes } from '@angular/router';
 import {canActivateGuardGuard} from './can-activate-guard.guard';
+import { LoginComponent } from './login/login.component';
+import { canDeactivateGuard } from './can-deactivate.guard';
+import { NotfoundComponent } from './notfound/notfound.component';
 
 const routes:Routes = [
   {
@@ -30,12 +33,22 @@ const routes:Routes = [
    {
     path:'orders-details/:orderID',
     component: OrderdetailsComponent,
-    canActivate: [canActivateGuardGuard]
+    canActivate: [canActivateGuardGuard],
+    canDeactivate: [canDeactivateGuard]
   },
   {
     path:'logout',
     component: LogoutComponent,
+  },
+  {
+    path: 'login',
+    component:  LoginComponent 
+  },
+  {
+    path: '**',
+    component: NotfoundComponent
   }
+
 ]
 @NgModule({
   declarations: [
@@ -44,7 +57,9 @@ const routes:Routes = [
     AboutusComponent,
     OrderdetailsComponent,
     OrdersComponent,
-    LogoutComponent
+    LogoutComponent,
+    LoginComponent,
+    NotfoundComponent
   ],
   imports: [
     BrowserModule,

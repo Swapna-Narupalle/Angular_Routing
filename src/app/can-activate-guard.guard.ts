@@ -1,13 +1,20 @@
-import { CanActivateFn } from '@angular/router';
-
+import { CanActivateFn, Router } from '@angular/router';
+import { inject } from '@angular/core';
 export const canActivateGuardGuard: CanActivateFn = (route, state) => {
-  let name = "Swapna";
+
+  //let name = "Swapna";   // login screen i goint to take the value
+  let router = inject(Router);
+
+  // localStorage.setItem("stuName", "Swapna");
+  let name = localStorage.getItem("stuName");
   if(name=="Swapna")
   {
     return true;
   }
   else
   {
+    // i want to navigate to the login screen;
+    router. navigate(['/login']);
     return false;
   }
   //return false;
