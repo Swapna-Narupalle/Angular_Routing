@@ -20,4 +20,19 @@ export class OrdersComponent {
         //  this.router.navigate(["../orders-details"], {fragment:id}); //fragment
 
       }
+
+      
+
+      ordersNavigation(tabName:string){
+        if(tabName == 'Overview'){
+          this.router.navigate(['/orders/moreinfo']);
+        }
+        else if(tabName == 'Benifits'){
+          this.router.navigate(['/orders/Benifits']);
+        }
+      }
+
+
+
+
 }
